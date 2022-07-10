@@ -3,4 +3,4 @@ module.exports = {
     domains: ['assets.vercel.com'],
     formats: ['image/avif', 'image/webp'],
   },
-}
+};

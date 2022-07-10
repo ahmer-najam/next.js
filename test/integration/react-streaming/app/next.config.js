@@ -8,4 +8,4 @@ module.exports = {
     // serverComponents: true,
     runtime: 'nodejs',
   },
-}
+};

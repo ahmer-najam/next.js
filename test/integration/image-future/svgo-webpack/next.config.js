@@ -15,4 +15,4 @@ module.exports = {
       allowFutureImage: true,
     },
   },
-}
+};

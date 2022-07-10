@@ -4,4 +4,4 @@ module.exports = {
       remotePatterns: [{ hostname: 'image-optimization-test.vercel.app' }],
     },
   },
-}
+};
