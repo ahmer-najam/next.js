@@ -4,4 +4,4 @@ module.exports = {
     runtime: 'nodejs',
     serverComponents: true,
   },
-}
+};
